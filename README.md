@@ -16,7 +16,7 @@ Data and analytics engineer. I own data end to end at a Series A SaaS company: i
 
 **How I work**
 
-Almost everything I ship is built through coding agents (Claude Code). The work lives in private company repos, so the contribution graph is the best public signal: 3,000+ commits across four repos since September 2025.
+Almost everything I ship is built through coding agents (Claude Code). The work lives in private company repos, so the contribution graph is the best public signal: 4,200+ commits across four repos since September 2025.
 
 **Stack:** SQL, Python, JavaScript · dbt, Postgres, Snowflake, BigQuery · Fivetran, dlt · HubSpot, Stripe · GitHub Actions · Claude, MCP
 
